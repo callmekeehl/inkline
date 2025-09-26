@@ -1,0 +1,14 @@
+const String beninFlag = "assets/images/benin.png";
+const String congoFlag = "assets/images/congo.png";
+const String egyptFlag = "assets/images/egypte.jpg";
+const String marocFlag = "assets/images/maroc.png";
+const String togoFlag = "assets/images/togo.png";
+const String zimbFlag = "assets/images/zimb.png";
+const String tanzFlag = "assets/images/tanzanie.png";
+const String pinkLake = "assets/images/pink_lake.jpg";
+const String victoriaLake = "assets/images/victoria.jpg";
+const String pyramid = "assets/images/pyramid.jpg";
+const String tanzanie = "assets/images/tanzanie.png";
+const String zongoFalls = "assets/images/zongo.png";
+const String agou = "assets/images/agou.png";
+const String table = "assets/images/table.jpg";
